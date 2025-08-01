@@ -1,0 +1,19 @@
+{
+    "bindings": [
+      {
+        "name": "Request",
+        "type": "serviceBusTrigger",
+        "direction": "in",
+        "queueName": "ProcessLitigationHoldRequest",
+        "connection": "ComplianceSbConnectionString"
+      },
+      {
+        "name": "Response",
+        "type": "serviceBus",
+        "direction": "out",
+        "queueName": "ProcessLitigationHoldReply",
+        "connection": "ComplianceSbConnectionString"
+      }
+    ]
+  }
+  

@@ -1,0 +1,162 @@
+{
+    "azureSqlServerName": {
+        "type": "string",
+        "description": "Name for Azure SQL server creation. Name rules: length - 1-128 symbols. Can't use:<>*%&:\/? Can't end with period or space.",
+        "value": null
+    },
+    "azureSqlDatabaseName": {
+        "type": "string",
+        "description": "Name for Azure SQL database creation. Name rules: length - 1-128 symbols. Can't use:<>*%&:\/? Can't end with period or space.",
+        "value": null
+    },
+    "azureSqlAdminLogin": {
+        "type": "string",
+        "description": "Azure SQL server administrator login. Your login name must not contain a SQL Identifier or a typical system name (like admin, administrator, sa, root, dbmanager, loginmanager, etc.) or a built-in database user or role (like dbo, guest, public, etc.). Your login name must not include non-alphanumeric characters. Your login name must not start with numbers or symbols.",
+        "value": null
+    },
+    "azureSqlAdminPassword": {
+        "type": "string",
+        "description": "AzureSQL server administrator password. Your password must be at least 8 characters in length. Your password must contain characters from three of the following categories: English uppercase letters, English lowercase letters, numbers (0-9), and non-alphanumeric characters (!, $, #, %, etc.).Your password cannot contain all or part of the login name. Part of a login name is defined as three or more consecutive alphanumeric characters.",
+        "value": null
+    },
+    "appServicePlanName": {
+        "type": "string",
+        "description": "Name for Azure App Service Plan creation. Name rules: length - 1-40 symbols. Contains alphanumerics and hyphens only.",
+        "value": null
+    },
+    "storageAccountName": {
+        "type": "string",
+        "description": "Name for Azure Storage account creation. Name rules: length - 3-24 symbols. Lowercase letters and numbers only.",
+        "value": null
+    },
+    "appInsightsName": {
+        "type": "string",
+        "description": "Name for Azure Application Insights creation. The name must contain between 1 to 255 characters inclusive. The name only allows alphanumeric characters, periods, underscores, hyphens and parenthesis and cannot end in a period. The name must be unique in the current resource group.",
+        "value": null
+    },
+    "mainFunctionAppName": {
+        "type": "string",
+        "description": "Name for Azure Function app  (Main .Net Core) creation/configuration. Name rules: length - 2-60 symbols. Contains alphanumerics and hyphens only. Can't start or end with hyphen.",
+        "value": null
+    },
+    "secondaryFunctionAppName": {
+        "type": "string",
+        "description": "Name for Azure Function app  (Secondary .Net Core) creation/configuration. Name rules: length - 2-60 symbols. Contains alphanumerics and hyphens only. Can't start or end with hyphen.",
+        "value": null
+    },
+    "reportingSiteUrl": {
+        "type": "string",
+        "description": "Absolute Reporting Sharepoint Site url",
+        "value": null
+    },
+    "complianceFunctionAppName": {
+        "type": "string",
+        "description": "Name for Azure Function app  (Compliance PowerShell) creation/configuration. Name rules: length - 2-60 symbols. Contains alphanumerics and hyphens only. Can't start or end with hyphen.",
+        "value": null
+    },
+    "keyVaultName": {
+        "type": "string",
+        "description": "Name for Azure Key Vault creation. Vault name must only contain alphanumeric characters and dashes and cannot start with a number. Vault name must be between 3-24 alphanumeric characters. The name must begin with a letter, end with a letter or digit, and not contain consecutive hyphens.",
+        "value": null
+    },
+    "complianceAdminLoginVaultValue": {
+        "type": "string",
+        "description": "Legal Hold compliance admin login (login of technical account for Advanced eDiscovery management). Will be used for Key Vault Secret creation.",
+        "value": null
+    },
+    "complianceAdminPasswordVaultValue": {
+        "type": "string",
+        "description": "Legal Hold compliance admin password (password of technical account for Advanced eDiscovery management). Will be used for Key Vault Secret creation.",
+        "value": null
+    },
+    "notificationLoginVaultValue": {
+        "type": "string",
+        "description": "Legal Hold notification account login (login of technical account for sending error notification). Will be used for Key Vault Secret creation.",
+        "value": null
+    },
+    "notificationPasswordVaultValue": {
+        "type": "string",
+        "description": "Legal Hold notification password (password of technical account for sending error notification). Will be used for Key Vault Secret creation.",
+        "value": null
+    },
+    "sharedMailbox": {
+        "type": "string",
+        "description": "Shared mailbox for sending notifications. Sample: legal-hold-notification@test.com",
+        "value": null
+    },
+    "notificationGroupId": {
+        "type": "string",
+        "description": "ID of Azure Ad group for sending notifications (members of group will be recipients)",
+        "value": null
+    },
+    "mailUser": {
+        "type": "string",
+        "description": "(Optional, defaults to graph user mailbox) Mailbox for receiving emails with control files. Sample: legal-hold-notification@test.com.",
+        "value": null
+    },
+    "mailFrom": {
+        "type": "string",
+        "description": "(Optional) Mail account to receive control emails from (used for filtering). Sample: legal-hold-notification@test.com.",
+        "value": null
+    },
+    "mailAttachmentName": {
+        "type": "string",
+        "description": "Name for file attachment in control email (used for filtering). Sample: users.csv.",
+        "value": null
+    },
+    "appId": {
+        "type": "string",
+        "description": "Azure AD App Id (Application (client) ID). Guid value.",
+        "value": null
+    },
+    "tenantId": {
+        "type": "string",
+        "description": "Directory (tenant) ID. Guid value.",
+        "value": null
+    },
+    "sharePointAdminUrl": {
+        "type": "string",
+        "description": "SharePoint Tenant admin site url. Sample:https://xxxxxxxxx-admin.sharepoint.com",
+        "value": null
+    },
+    "sharePointRootUrl": {
+        "type": "string",
+        "description": "SharePoint root site collection url. Sample:https://xxxxxxxxx.sharepoint.com",
+        "value": null
+    },
+    "oneDriveRootUrl": {
+        "type": "string",
+        "description": "OneDrive root site url. Sample:https://xxxxxxxxx-my.sharepoint.com",
+        "value": null
+    },
+    "complianceCaseUserMembers": {
+        "type": "string",
+        "description": "List of user principal names for access assignment to compliance cases. Template: {upn1}; {upn2}",
+        "value": null
+    },
+    "certificateThumbprint": {
+        "type": "string",
+        "description": "Thumbprint of certificate for Azure Function app and Azure AD App. Guid value. Sample:73ed9a544f480546e70856f6b2a136fe02c4e9b4",
+        "value": null
+    },
+    "certificateFilePath": {
+        "type": "string",
+        "description": "Path to certificate (.PFX) file. Sample:C:\\Certificates\\sample.pfx",
+        "value": null
+    },
+    "certificatePassword": {
+        "type": "string",
+        "description": "The certificate (.PFX)  password",
+        "value": null
+    },
+    "LogicAppName": {
+        "type": "string",
+        "description": "Logic app name",
+        "value": null
+    },
+    "logicAppTargetAzureFunctionId": {
+        "type": "string",
+        "description": "Target function id for logic app",
+        "value": null
+    }
+}

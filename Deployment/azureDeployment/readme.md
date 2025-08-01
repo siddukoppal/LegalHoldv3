@@ -1,0 +1,1 @@
+make sure that all scripts provisioning scripts (sql scripts) up do date

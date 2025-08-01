@@ -1,0 +1,18 @@
+{
+  "bindings": [
+    {
+      "name": "Request",
+      "type": "serviceBusTrigger",
+      "direction": "in",
+      "queueName": "ProcessComplianceCasePolicyRequest",
+      "connection": "ComplianceSbConnectionString"
+    },
+    {
+      "name": "Response",
+      "type": "serviceBus",
+      "direction": "out",
+      "queueName": "ProcessComplianceCasePolicyReply",
+      "connection": "ComplianceSbConnectionString"
+    }
+  ]
+}

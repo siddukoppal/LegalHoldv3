@@ -1,0 +1,25 @@
+{
+  "$schema": "schema.json",
+  "actions": [
+    {
+      "verb": "triggerFlow",
+      "url": "##JMLLogicAppUrl##",
+      "name": "Add site to JML processing list",
+      "parameters": {
+        "event": "Microsoft Event",
+        "product": "SharePoint"
+      }
+    },
+    {
+      "verb": "triggerFlow",
+      "url": "##LHLogicAppUrl##",
+      "name": "Add site to LH processing list",
+      "parameters": {
+        "event": "Microsoft Event",
+        "product": "SharePoint"
+      }
+    }
+  ],
+  "bindata": {},
+  "version": 1
+};

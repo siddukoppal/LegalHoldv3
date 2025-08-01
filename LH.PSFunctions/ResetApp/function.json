@@ -1,0 +1,12 @@
+{
+    "bindings": [
+      {
+        "name": "Request",
+        "type": "serviceBusTrigger",
+        "direction": "in",
+        "queueName": "ResetApp",
+        "connection": "ComplianceSbConnectionString"
+      }
+    ]
+  }
+  

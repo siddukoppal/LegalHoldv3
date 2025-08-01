@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30503.244
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LH.Functions", "LH.Functions\LH.Functions.csproj", "{3384F972-9811-42D1-9DFE-BE251E982F93}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LH.Data", "LH.Data\LH.Data.csproj", "{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GraphAPI", "GraphAPI\GraphAPI.csproj", "{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SharePointAPI", "SharePointAPI\SharePointAPI.csproj", "{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LH.Shared", "LH.Shared\LH.Shared.csproj", "{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LH.SecondaryFunctions", "LH.SecondaryFunctions\LH.SecondaryFunctions.csproj", "{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Dev-Azure|Any CPU = Dev-Azure|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Dev-Azure|Any CPU.ActiveCfg = Dev-Azure|Any CPU
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Dev-Azure|Any CPU.Build.0 = Dev-Azure|Any CPU
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3384F972-9811-42D1-9DFE-BE251E982F93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Dev-Azure|Any CPU.ActiveCfg = Dev-Azure|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Dev-Azure|Any CPU.Build.0 = Dev-Azure|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E53869C-277B-44D7-B833-C2AD7E7ECA8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Dev-Azure|Any CPU.ActiveCfg = Dev-Azure|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Dev-Azure|Any CPU.Build.0 = Dev-Azure|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8D4BEEC-D1A4-4117-A372-B201BD73BC1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Dev-Azure|Any CPU.ActiveCfg = Dev-Azure|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Dev-Azure|Any CPU.Build.0 = Dev-Azure|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18D2AEB2-6DE3-4502-A3EA-0020E74FBB42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Dev-Azure|Any CPU.ActiveCfg = Debug|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Dev-Azure|Any CPU.Build.0 = Debug|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{412C25DC-79E1-4D1E-BE56-3C7CF7C19CBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Dev-Azure|Any CPU.ActiveCfg = Debug|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Dev-Azure|Any CPU.Build.0 = Debug|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C603A770-E96A-4BE3-81C6-FC3FF3B4F6CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CD55E6B-F7A8-4213-99D4-AF1F7DE9EF73}
+	EndGlobalSection
+EndGlobal

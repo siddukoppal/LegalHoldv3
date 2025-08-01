@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<pnp:Provisioning xmlns:pnp="http://schemas.dev.office.com/PnP/2020/02/ProvisioningSchema">
+    <pnp:Preferences Generator="PnP.Framework, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null" />
+    <pnp:Templates ID="Reporting-ListsTemplate">
+        <pnp:ProvisioningTemplate ID="Reporting-ListsTemplate-ID" Version="1">
+
+            <pnp:SiteFields>
+                <Field Type="DateTime" ID="{cfe5545b-a490-4844-9b06-df79bc116c66}" Name="LH_StartDate" DisplayName="Start Date" Format="DateOnly" Required="FALSE" Indexed="TRUE" Group="LH Reporting" />
+                <Field Type="DateTime" ID="{a73b99b1-7331-4fb0-923a-522eebee86d0}" Name="LH_EndDate" DisplayName="End Date" Format="DateOnly" Required="FALSE" Indexed="TRUE" Group="LH Reporting" />
+                <Field Type="Text" ID="{2d18ec72-431c-48a3-adad-e52011bbc1ac}" Name="LH_UPN" DisplayName="UPN" Required="FALSE" Indexed="FALSE" Group="LH Reporting" />
+            </pnp:SiteFields>
+
+            <pnp:ContentTypes>
+                <pnp:ContentType ID="0x01004B08A22251B46DB9AB53C9F09EB56BC7" Name="LH Report Request" Description="" Group="LH Reporting">
+                    <pnp:FieldRefs>
+                        <pnp:FieldRef ID="fa564e0f-0c70-4ab9-b863-0177e6ddd247" Name="Title" Required="false" Hidden="true" />
+                        <pnp:FieldRef ID="{cfe5545b-a490-4844-9b06-df79bc116c66}" Name="LH_StartDate" Required="false" />
+                        <pnp:FieldRef ID="{a73b99b1-7331-4fb0-923a-522eebee86d0}" Name="LH_EndDate" Required="false" />
+                        <pnp:FieldRef ID="{2d18ec72-431c-48a3-adad-e52011bbc1ac}" Name="LH_UPN" Required="false" />
+                    </pnp:FieldRefs>
+                </pnp:ContentType>
+            </pnp:ContentTypes>
+
+            <pnp:Lists>
+                <pnp:ListInstance Title="LH Reports" TemplateType="101" Url="LHReports" EnableFolderCreation="false" ReadSecurity="2" WriteSecurity="2"></pnp:ListInstance>
+                <pnp:ListInstance Title="LH Report Requests" TemplateType="100" Url="Lists/LHReportRequests" EnableFolderCreation="false">
+                    <pnp:ContentTypeBindings>
+                        <pnp:ContentTypeBinding ContentTypeID="0x01004B08A22251B46DB9AB53C9F09EB56BC7" Default="true" />
+                        <pnp:ContentTypeBinding ContentTypeID="0x01" Remove="true" />
+                    </pnp:ContentTypeBindings>
+                    <pnp:Views>
+                        <View Name="{b9c45ee8-0f5d-49b1-aa4f-1861b4c9ddd9}" DefaultView="TRUE" MobileView="TRUE" MobileDefaultView="TRUE" Type="HTML" DisplayName="All Items" Url="{site}/Lists/ReportRequests/Forms/AllItems.aspx" Level="1" BaseViewID="1" ContentTypeID="0x" ImageUrl="/_layouts/15/images/dlicon.png?rev=44">
+                            <Query>
+                                <OrderBy>
+                                    <FieldRef Name="ID" />
+                                </OrderBy>
+                            </Query>
+                            <ViewFields>
+                                <FieldRef Name="LH_StartDate" />
+                                <FieldRef Name="LH_EndDate" />
+                                <FieldRef Name="LH_UPN" />
+                            </ViewFields>
+                            <Aggregations Value="Off" />
+                            <JSLink>clienttemplates.js</JSLink>
+                        </View>
+                    </pnp:Views>
+                </pnp:ListInstance>
+            </pnp:Lists>
+        </pnp:ProvisioningTemplate>
+    </pnp:Templates>
+</pnp:Provisioning>

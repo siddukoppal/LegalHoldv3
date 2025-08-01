@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "functionTimeout": "-1",
+  "logging": {
+    "applicationInsights": {
+      "samplingExcludedTypes": "Request",
+      "samplingSettings": {
+        "isEnabled": true,
+        "excludedTypes": "Request;Dependency"
+      },
+      "enableDependencyTracking": false
+    },
+    "logLevel": {
+      "LH.Data": "Warning",
+      "LH.Data.Services": "Warning",
+      "LH.SecondaryFunctions": "Information",
+      "LH.SecondaryFunctions.Services": "Information",
+      "GraphAPI": "Warning",
+      "GraphAPI.Services": "Warning",
+      "Microsoft.EntityFrameworkCore.Database.Command": "Warning",
+      "Microsoft.EntityFrameworkCore": "Warning",
+      "Microsoft.AspNetCore": "Warning",
+      "Azure.Core": "Warning"
+    }
+  }
+}

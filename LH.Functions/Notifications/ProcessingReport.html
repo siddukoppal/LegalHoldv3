@@ -1,0 +1,32 @@
+﻿<template id="body-template">
+    <section>
+        <p style="font-size:16px">
+            Legal Hold run report:<br />
+            Tracking apply/renew requested: {{NewTrackRequests}}<br />
+            Tracking stop requested: {{NewStopTrackingRequests}}<br />
+            <br />            
+            Total errors during execution (check LegalHold logs in azure AppInsights): <strong>{{TotalExecutionErrors}}</strong><br />
+            <br />
+            List of users with tracking failed to stop:<br />
+            <strong>{{ErroredStop}}</strong><br />
+            <br />
+            List of users with tracking successfully stopped:<br />
+            {{SuccesfullStop}}<br />
+            <br />
+            List of users with tracking failed to aply:<br />
+            <strong>{{ErroredAdd}}</strong><br />
+            <br />
+            List of users with tracking successfully applied/renewed:<br />
+            {{SuccesfullAdd}}<br />
+            <br />
+            Total requests with failed AAD user validation: <strong>{{InvalidRequestCount}}</strong><br />
+        </p>
+        <p style="font-size:14px">
+            You can get more details from Application Insights logs of Legal Hold.
+        </p>
+    </section>
+</template>
+
+<template id="mail-subject">
+    Legal Hold - Notification (processing report)
+</template>

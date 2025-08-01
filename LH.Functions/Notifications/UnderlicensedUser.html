@@ -1,0 +1,30 @@
+﻿<template id="body-template">
+    <section>
+        <p style="font-size:16px">
+            The list of user which are not found in AAD or don't have required license below:
+        </p>
+        <table style="border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th style="border: 1px solid #ddd;padding: 15px;">User principal name</th>
+                    <th style="border: 1px solid #ddd;padding: 15px;">Currently Assigned Licenses</th>
+            </thead>
+            <tbody>
+                {{INVALIDUSERS}}
+            </tbody>
+        </table>
+    </section>
+</template>
+
+
+
+<template id="mail-subject">
+    Legal Hold - Notification (insufficiently licensed users validation)
+</template>
+
+<template id="invalid-users">
+    <tr>
+        <td style="border: 1px solid #ddd;padding: 15px;">{{UPN}}</td>
+        <td style="border: 1px solid #ddd;padding: 15px;">{{LICENSE_TYPE}}</td>
+    </tr>
+</template>

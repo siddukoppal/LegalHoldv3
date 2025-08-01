@@ -1,0 +1,35 @@
+{
+  "version": "2.0",
+  "functionTimeout": "-1",
+  "logging": {
+    "applicationInsights": {
+      "samplingExcludedTypes": "Request",
+      "samplingSettings": {
+        "isEnabled": true,
+        "excludedTypes": "Request;Dependency"
+      },
+      "enableDependencyTracking": false
+    },
+    "logLevel": {
+     // "default": "Trace"
+      "LH.Data": "Warning",
+      "LH.Data.Services": "Warning",
+      "LH.Functions": "Information",
+      "LH.Functions.Services": "Information",
+      "GraphAPI": "Warning",
+      "GraphAPI.Services": "Warning",
+      "Microsoft.EntityFrameworkCore.Database.Command": "Warning",
+      "Microsoft.EntityFrameworkCore": "Warning"
+    }
+  },
+  "extensions": {
+    "serviceBus": {
+      "messageHandlerOptions": {
+        "maxConcurrentCalls": 1
+      }
+    }
+  },
+  "singleton": {
+    "listenerLockPeriod": "00:00:15"
+  }
+} 

@@ -1,0 +1,14 @@
+﻿<template id="body-template">
+    <section>
+        <p style="font-size:16px">
+            Something went wrong with <strong>{{USERPRINCIPALNAME}}</strong>. Exception thrown: <strong>{{DESCRIPTION}}</strong>.
+        </p>
+        <p style="font-size:14px">
+            You can get more details from Application Insights logs of Legal Hold.
+        </p>
+    </section>
+</template>
+
+<template id="mail-subject">
+    Legal Hold - Notification (failing processing)
+</template>
